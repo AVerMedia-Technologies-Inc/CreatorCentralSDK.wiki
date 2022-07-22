@@ -10,6 +10,10 @@ It has a count widget and a random number widget.
 [Clock Widget by JavaScript](https://github.com/AVerMedia-Technologies-Inc/WidgetJSSample) is a JavaScript based sample application
 that include a simple digital/analog clock widget.
 
+## IFTTT Webhooks for AVerMedia Creator Central
+[IFTTT](https://github.com/AVerMedia-Technologies-Inc/IFTTT) is another JavaScript widget. It add IFTTT Webhooks widgets to your Creator Central.
+
+
 # Sample packages for V1 SDK
 
 **Please note that we are migrating to SDK V2.**
