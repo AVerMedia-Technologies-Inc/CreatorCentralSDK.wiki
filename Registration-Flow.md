@@ -1,5 +1,3 @@
-# Package Registration
-
 When launching the Creator Central application spawns one instance of a package. The package will be called as the following:
 
 - For JavaScript packages, its `connectCreatorCentral()` is called with specific parameters.
