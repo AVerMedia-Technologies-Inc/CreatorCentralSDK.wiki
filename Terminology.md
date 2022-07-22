@@ -1,5 +1,5 @@
 # Preview
-![terminology](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/images/00_terminology.jpg)
+![terminology](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/00_terminology.jpg)
 
 # Widget List
 
