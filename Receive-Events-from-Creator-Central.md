@@ -1,5 +1,3 @@
-# Receive Events from Creator Central
-
 When Creator Central loads the Package, it will send events to them.
 Both the Package and the Property View can receive these events:
 
@@ -31,9 +29,9 @@ The Property View will receive these events. The Package won't receive them.
 | [sendToPropertyView](#on-property-message-received) | When a message is sent via [setToPropertyView](Send-Events-To-Creator-Central#send-to-property-view). |
 
 
-## Events can be received in Package and Property View
+# Events can be received in Package and Property View
 
-### On Widget Settings Arrived
+## On Widget Settings Arrived
 
 This event will be sent to Package and Property View under the following scenario.
 - A [getWidgetSettings](Send-Events-To-Creator-Central#get-widget-settings) event is sent to retrieve the persistent data stored for the widget.
@@ -57,7 +55,7 @@ This event will be sent to Package and Property View under the following scenari
 | payload | A JSON data contains persistently stored data. |
 
 
-### On Package Settings Arrived
+## On Package Settings Arrived
 
 A `didReceivePackageSettings` event will be received after sending the [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event to retrieve the persistent data stored for the Package.
 
@@ -74,9 +72,9 @@ A `didReceivePackageSettings` event will be received after sending the [getPacka
 | payload | A JSON data contains persistently stored data. | 
 
 
-## Events can be received in Package only
+# Events can be received in Package only
 
-### Action Down
+## Action Down
 
 When the user presses a display view on the panel or a function key of AX devices, the package will receive the `actionDown` event.
 
@@ -105,7 +103,7 @@ The payload object contains the following members:
 | state   | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
 
-### Action Up
+## Action Up
 
 When the user releases his finger from the panel or a function key of AX devices, the package will receive the `actionUp` event.
 
@@ -134,7 +132,7 @@ The payload object contains the following members:
 | state     | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
 
-### Action Triggered
+## Action Triggered
 
 When the user presses a display view and then releases within it, the package will receive the `actionTriggered` event.
 
@@ -163,7 +161,7 @@ The payload object contains the following members:
 | state    | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
 
-### Widget Appear
+## Widget Appear
 
 The package will receive `willAppear` event when:
 - A user switches profiles.
@@ -195,7 +193,7 @@ The payload object contains the following members:
 | state    | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
 
-### Widget Disappear
+## Widget Disappear
 
 The package will receive `willDisappear` event when:
 - A user switches profiles.
@@ -227,7 +225,7 @@ The payload object contains the following members:
 | state   | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
 
-### Property View Appear
+## Property View Appear
 
 The package will receive `propertyViewDidAppear` event when the Property View is displayed in the Panel.
 
@@ -246,7 +244,7 @@ The package will receive `propertyViewDidAppear` event when the Property View is
 | context | A unique identifier of the widget's instance. |
 
 
-### Property View Disappear
+## Property View Disappear
 
 The package will receive `propertyViewDidDisappear` event when the Property View is removed from the Panel.
 
@@ -265,7 +263,7 @@ The package will receive `propertyViewDidDisappear` event when the Property View
 | context | A unique identifier of the widget's instance. |
 
 
-### On Package Message Arrived
+## On Package Message Arrived
 
 The package will receive a `sendToPackage` event when the property view sends a [sendToPackage](EventsSent.md#send-to-package) event:
 
@@ -288,7 +286,7 @@ The package will receive a `sendToPackage` event when the property view sends a 
 When the package received this event, it will change the properties or data of a specific widget based on the JSON object.
 
 
-### On Widget Title Arrived
+## On Widget Title Arrived
 
 The package will receive `didReceiveWidgetTitle` event when:
 - A [getWidgetTitle](EventsSent.md#get-widget-title) event is sent.
@@ -311,7 +309,7 @@ The package will receive `didReceiveWidgetTitle` event when:
 | payload | A JSON data contains the array of widget title. | 
 
 
-### On Widget Icon Arrived
+## On Widget Icon Arrived
 
 The package will receive `didReceiveWidgetIcon` event when:
 - A [getWidgetIcon](EventsSent.md#get-widget-icon) event is sent.
@@ -333,7 +331,7 @@ The package will receive `didReceiveWidgetIcon` event when:
 | context | A unique identifier of the widget's instance.  |
 | payload | A JSON data contains the array of widget icon. | 
 
-### On Widget Title Style Arrived
+## On Widget Title Style Arrived
 
 The package will receive `didReceiveFontAttribute` event when:
 - A [getFontAttribute](EventsSent.md#get-widget-title-style) event is sent.
@@ -364,9 +362,9 @@ The package will receive `didReceiveFontAttribute` event when:
 | payload | A JSON data contains the attributes of widget. | 
 
 
-## Events can be received in Package and Property View
+# Events can be received in Package and Property View
 
-### On Property Message Received
+## On Property Message Received
 
 The property view will receive a `sendToPropertyView` event when the package sends a [sendToPropertyView](EventsSent.md#send-to-property-view) event:
 
