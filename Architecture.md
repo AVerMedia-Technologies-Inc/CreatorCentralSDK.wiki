@@ -4,7 +4,7 @@ Creator Central is a utility application that helps you manage your AX devices.
 It loads all the custom packages when the application starts.
 
 WebSocket APIs allow bidirectional communication between the packages and the Creator Central application using JSON.
-![architecture](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/images/01_architecture.jpg)
+![architecture](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/01_architecture.jpg)
 
 ## Package Registration
 
@@ -24,7 +24,7 @@ Creator Central is an application that runs on Windows and macOS, So it supports
 These packages can be executables written in JavaScript, C++ or other programming languages.
 
 # Package
-![package components](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/images/02_package_components.png)
+![package components](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/02_package_components.png)
 
 A package is composed of 4 parts:
 
