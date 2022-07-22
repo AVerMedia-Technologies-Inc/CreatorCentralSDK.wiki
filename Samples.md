@@ -6,7 +6,7 @@ You can find some different widgets written in different programming languages.
 [Number Toolbox](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox) is a C++ based sample application. 
 It has a count widget and a random number widget.
 
-### Clock Widget by JavaScript
+## Clock Widget by JavaScript
 [Clock Widget by JavaScript](https://github.com/AVerMedia-Technologies-Inc/WidgetJSSample) is a JavaScript based sample application
 that include a simple digital/analog clock widget.
 
