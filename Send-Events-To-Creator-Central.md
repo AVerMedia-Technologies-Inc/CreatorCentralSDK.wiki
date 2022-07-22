@@ -205,7 +205,7 @@ The package can send a `changeImage` event to the Creator Central application to
     "payload": {
         "image": "<base64 encoded image>"
     }
-};
+}
 ```
 
 | Members | Description                                   |
