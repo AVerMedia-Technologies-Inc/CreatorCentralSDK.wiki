@@ -6,7 +6,7 @@ Both the Package and the Property View can receive these events:
 | Event                                                     | Description                                                                    |
 |-----------------------------------------------------------|--------------------------------------------------------------------------------|
 | [didReceiveWidgetSettings](#on-widget-settings-arrived)   | When a widget is displayed or a widget setting is changed.                     |
-| [didReceivePackageSettings](#on-package-settings-arrived) | When a [getPackageSettings](EventsSent.md#get-package-settings) event is sent. |
+| [didReceivePackageSettings](#on-package-settings-arrived) | When a [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event is sent. |
 
 These events will be sent to Package only. 
 
@@ -19,16 +19,16 @@ These events will be sent to Package only.
 | [widgetWillDisappear](#widget-disappear)                  | When switching profile, an instance of a widget will be invisible.                                     |
 | [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                      |
 | [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                      |
-| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](EventsSent.md#send-to-package).                             |
-| [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](EventsSent.md#get-widget-title) event is sent or a user changes the title.       | 
-| [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](EventsSent.md#get-widget-icon) event is sent or a user changes an icon.           |
-| [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](EventsSent.md#get-widget-title-style) event is sent or user changes the style. |
+| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](Send-Events-To-Creator-Central#send-to-package).                             |
+| [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.       | 
+| [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.           |
+| [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](Send-Events-To-Creator-Central#get-widget-title-style) event is sent or user changes the style. |
 
 The Property View will receive these events. The Package won't receive them.
 
 | Event                                               | Description                                                                          |
 |-----------------------------------------------------|--------------------------------------------------------------------------------------|
-| [sendToPropertyView](#on-property-message-received) | When a message is sent via [setToPropertyView](EventsSent.md#send-to-property-view). |
+| [sendToPropertyView](#on-property-message-received) | When a message is sent via [setToPropertyView](Send-Events-To-Creator-Central#send-to-property-view). |
 
 
 ## Events can be received in Package and Property View
@@ -36,9 +36,9 @@ The Property View will receive these events. The Package won't receive them.
 ### On Widget Settings Arrived
 
 This event will be sent to Package and Property View under the following scenario.
-- A [getWidgetSettings](EventsSent.md#get-widget-settings) event is sent to retrieve the persistent data stored for the widget.
+- A [getWidgetSettings](Send-Events-To-Creator-Central#get-widget-settings) event is sent to retrieve the persistent data stored for the widget.
 - A Widget is loaded to be displayed in the Panel.
-- A [setWidgetSettings](EventsSent.md#set-widget-settings) event is sent to store a persistent copy for the widget.
+- A [setWidgetSettings](Send-Events-To-Creator-Central#set-widget-settings) event is sent to store a persistent copy for the widget.
 
 ``` json
 {
@@ -59,7 +59,7 @@ This event will be sent to Package and Property View under the following scenari
 
 ### On Package Settings Arrived
 
-A `didReceivePackageSettings` event will be received after sending the [getPackageSettings](EventsSent.md#get-package-settings) event to retrieve the persistent data stored for the Package.
+A `didReceivePackageSettings` event will be received after sending the [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event to retrieve the persistent data stored for the Package.
 
 ``` json
 {
