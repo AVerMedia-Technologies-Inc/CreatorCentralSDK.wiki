@@ -1,5 +1,3 @@
-# Send Events To Creator Central 
-
 The Package and Property View can send following events to Creator Central application:
 
 | Event                                       | Description                                             |
@@ -32,9 +30,9 @@ The following events are exclusive to Property View:
 | [sendToPackage](#send-to-package) | Send a payload to the package. |
 
 
-## Events available for Package and Property View
+# Events available for Package and Property View
 
-### Set Widget Settings
+## Set Widget Settings
 
 The package and property view can save data persistently for the widget's instance using the `setWidgetSettings` event. 
 Note that the property view will automatically receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event with the new settings. 
@@ -55,7 +53,7 @@ Similarly, the package will automatically receive a [didReceiveWidgetSettings](R
 | payload | A JSON object which is persistently saved for the widget's instance. |
 
 
-### Get Widget Settings
+## Get Widget Settings
 
 The package and property view can request the persistent data stored for the widget's instance using the `getWidgetSettings` event.
 
@@ -72,7 +70,7 @@ The package and property view can request the persistent data stored for the wid
 
 The package and property view will receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event containing the settings for this widget:
 
-### Set Package Settings
+## Set Package Settings
 
 The package and property view can use this event to save tokens that should be available to every widget in the package.
 
@@ -96,7 +94,7 @@ Please keep in your mind: when the package uses this API, the Property View will
 Similarly, when the Property View uses this API, the package will also receive a [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) callback with the new settings.
 
 
-### Get Package Settings
+## Get Package Settings
 
 The package and Property View can request the persistent data which available to every widget in the package using the `getPackageSettings` event:
 
@@ -115,7 +113,7 @@ The package and Property View can request the persistent data which available to
 The package or Property View will receive an event [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) containing the global settings:
 
 
-### Send Log
+## Send Log
 
 The package and Property View can use the `sendLog` event to write a debug message to the logs file:
 
@@ -140,7 +138,7 @@ The payload object contains the following members:
 | message | A string to write to the logs file.  |
 
 
-### Open Url
+## Open Url
 
 The package and Property View can use the `openUrl` event to open a webpage in the external browser:
 
@@ -165,9 +163,9 @@ The payload object contains the following members:
 | url     | A url to external website |
 
 
-## Package Only Events
+# Package Only Events
 
-### Change Widget Title
+## Change Widget Title
 
 The package can send a `changeTitle` event to the Creator Central application to change the title displayed on the display view of widget for a specific state.
 
@@ -196,7 +194,7 @@ The payload object contains the following members:
 | title   | The title to display.                                                               |
 
 
-### Change Widget Image
+## Change Widget Image
 
 The package can send a `changeImage` event to the Creator Central application to change the image displayed on the display view of widget.
 
@@ -223,7 +221,7 @@ The payload object contains the following members:
 | image     | The image to display encoded in base64 with the image format declared in the mime type. |
 
 
-### Change Widget State
+## Change Widget State
 
 The package can change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](PackageConfiguration.md)
 
@@ -250,7 +248,7 @@ The payload object contains the following members:
 | state   | A zero-based integer value representing the state of a widget with multiple states. |
 
 
-### Change Widget Title Style
+## Change Widget Title Style
 
 The package can send a `changeFontAttribute` event to the Creator Central application to change the font attributes of widget.
 
@@ -289,7 +287,7 @@ The payload object contains the following members:
 | underLine  | Required | Show the title with underline style.                                                    |
 
 
-### Change Widget Action Effect
+## Change Widget Action Effect
 
 The package can send a `changeActionEffect` event to Creator Central application to change the effect displayed on the display view of widget.
 
@@ -318,7 +316,7 @@ The payload object contains the following members:
 | image    | Optional | The image to display encoded in base64 with the image format declared in the mime type.                                                                                                                |
 
 
-### Get Widget Title
+## Get Widget Title
 
 Request the title list of the widget's instance.
 
@@ -337,7 +335,7 @@ Request the title list of the widget's instance.
 The package and Property View will receive a [didReceiveWidgetTitle](Receive-Events-from-Creator-Central#on-widget-title-arrived) event containing the settings.
 
 
-### Get Widget Icon
+## Get Widget Icon
 
 Request the icon list of the widget's instance.
 
@@ -356,7 +354,7 @@ Request the icon list of the widget's instance.
 The package and Property View will receive a [didReceiveWidgetIcon](Receive-Events-from-Creator-Central#on-widget-icon-arrived) event containing the settings.
 
 
-### Get Widget Title Style
+## Get Widget Title Style
 
 The package can request the icon list of an instance of widget using the `getFontAttribute` event.
 
@@ -375,7 +373,7 @@ The package can request the icon list of an instance of widget using the `getFon
 The package and Property View will receive a [didReceiveFontAttribute](Receive-Events-from-Creator-Central#on-widget-title-style-arrived) event containing the settings.
 
 
-### Send To Property View
+## Send To Property View
 
 The package can send a payload to the Property View using the `sendToPropertyView` event:
 
@@ -398,8 +396,8 @@ The package can send a payload to the Property View using the `sendToPropertyVie
 The property view will receive a [sendToPropertyView](Receive-Events-from-Creator-Central#on-property-message-received) event containing the payload.
 
 
-## Property View Only Events
-### Send To Package
+# Property View Only Events
+## Send To Package
 
 The property view can send a payload to the package using the `sendToPackage` event:
 ``` json
