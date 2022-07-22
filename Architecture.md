@@ -66,7 +66,7 @@ You can also use [setPackageSettings](Send-Events-To-Creator-Central#set-package
 
 A package can have one or multiple widgets in its [Package Configuration](Package-Configuration).
 Developers must define these widgets correctly for Creator Central.
-Please read the documents or check our [samples](Samples.md).
+Please read the documents or check our [samples](Samples).
 
 Each Widget must also have its own Unique Identifier for the Creator Central application to identify widgets in the same package.
 We strongly suggest to name your identifier in **reverse-DNS** format.
