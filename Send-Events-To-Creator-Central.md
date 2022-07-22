@@ -37,8 +37,8 @@ The following events are exclusive to Property View:
 ### Set Widget Settings
 
 The package and property view can save data persistently for the widget's instance using the `setWidgetSettings` event. 
-Note that the property view will automatically receive a [didReceiveWidgetSettings](EventsReceived.md#on-widget-settings-arrived) event with the new settings. 
-Similarly, the package will automatically receive a [didReceiveWidgetSettings](EventsReceived.md#on-widget-settings-arrived) event with the new settings when the property view sends this event.
+Note that the property view will automatically receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event with the new settings. 
+Similarly, the package will automatically receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event with the new settings when the property view sends this event.
 
 ``` json
 {
@@ -70,7 +70,7 @@ The package and property view can request the persistent data stored for the wid
 | event   | getWidgetSettings                             |
 | context | A unique identifier of the widget's instance. |
 
-The package and property view will receive a [didReceiveWidgetSettings](EventsReceived.md#on-widget-settings-arrived) event containing the settings for this widget:
+The package and property view will receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event containing the settings for this widget:
 
 ### Set Package Settings
 
@@ -92,8 +92,8 @@ The package and property view can use this event to save tokens that should be a
 | context | The package's UUID in PackageConfig.json.                                               |
 | payload | A JSON object which is persistently saved and available to every widget in the package. |
 
-Please keep in your mind: when the package uses this API, the Property View will automatically receive a [didReceivePackageSettings](EventsReceived.md#on-package-settings-arrived) callback with the new settings. 
-Similarly, when the Property View uses this API, the package will also receive a [didReceivePackageSettings](EventsReceived.md#on-package-settings-arrived) callback with the new settings.
+Please keep in your mind: when the package uses this API, the Property View will automatically receive a [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) callback with the new settings. 
+Similarly, when the Property View uses this API, the package will also receive a [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) callback with the new settings.
 
 
 ### Get Package Settings
@@ -112,7 +112,7 @@ The package and Property View can request the persistent data which available to
 | event   | getPackageSettings                        |
 | context | The package's UUID in PackageConfig.json. |
 
-The package or Property View will receive an event [didReceivePackageSettings](EventsReceived.md#on-package-settings-arrived) containing the global settings:
+The package or Property View will receive an event [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) containing the global settings:
 
 
 ### Send Log
@@ -334,7 +334,7 @@ Request the title list of the widget's instance.
 | event   | getWidgetTitle                                |
 | context | A unique identifier of the widget's instance. |
 
-The package and Property View will receive a [didReceiveWidgetTitle](EventsReceived.md#on-widget-title-arrived) event containing the settings.
+The package and Property View will receive a [didReceiveWidgetTitle](Receive-Events-from-Creator-Central#on-widget-title-arrived) event containing the settings.
 
 
 ### Get Widget Icon
@@ -353,7 +353,7 @@ Request the icon list of the widget's instance.
 | event   | getWidgetIcon                                 |
 | context | A unique identifier of the widget's instance. |
 
-The package and Property View will receive a [didReceiveWidgetIcon](EventsReceived.md#on-widget-icon-arrived) event containing the settings.
+The package and Property View will receive a [didReceiveWidgetIcon](Receive-Events-from-Creator-Central#on-widget-icon-arrived) event containing the settings.
 
 
 ### Get Widget Title Style
@@ -372,7 +372,7 @@ The package can request the icon list of an instance of widget using the `getFon
 | event   | getFontAttribute                         |
 | context | A value to identify the widget instance. |
 
-The package and Property View will receive a [didReceiveFontAttribute](EventsReceived.md#on-widget-title-style-arrived) event containing the settings.
+The package and Property View will receive a [didReceiveFontAttribute](Receive-Events-from-Creator-Central#on-widget-title-style-arrived) event containing the settings.
 
 
 ### Send To Property View
@@ -395,7 +395,7 @@ The package can send a payload to the Property View using the `sendToPropertyVie
 | context | A value to identify the widget instance. |
 | payload | A JSON object                            |
 
-The property view will receive a [sendToPropertyView](EventsReceived.md#on-property-message-received) event containing the payload.
+The property view will receive a [sendToPropertyView](Receive-Events-from-Creator-Central#on-property-message-received) event containing the payload.
 
 
 ## Property View Only Events
@@ -418,4 +418,4 @@ The property view can send a payload to the package using the `sendToPackage` ev
 | context | A unique identifier of the widget's instance. |
 | payload | A JSON object                                 |
 
-The package will receive a [sendToPackage](EventsReceived.md#on-package-message-arrived) event containing the payload.
+The package will receive a [sendToPackage](Receive-Events-from-Creator-Central#on-package-message-arrived) event containing the payload.
