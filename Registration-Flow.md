@@ -9,7 +9,7 @@ These parameters contain the port and unique identifier for the communication be
 - [Compiled package Registration](#compiled-package-registration)
 - [Property View Registration](#property-view-registration)
 
-You can check our [samples](Samples.md) to find further information.
+You can check our [samples](Samples) to find further information.
 
 # JavaScript Package Registration
 
