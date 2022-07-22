@@ -134,7 +134,7 @@ One Package can have one or multiple widgets. For example, our [NumberToolbox](h
 ### States
 
 Each widget can have one or more states. For example, the Switch widget can have two states, ON and OFF.
-The package can send a [changeState](EventsSent.md#change-widget-state) event.
+The package can send a [changeState](Send-Events-To-Creator-Central#change-widget-state) event.
 
 | Member | Type     | Description                                                                                                                |
 |--------|----------|----------------------------------------------------------------------------------------------------------------------------|

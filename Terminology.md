@@ -29,7 +29,11 @@ A user can identify the cpu loading by the value and color of the widget's Displ
 Property View is a property configuration panel. When user selected one widget in Panel, it will show its own properties here.
 A widget can use these properties to change its icon, title or other configurations.
 
+To learn more about Property View, please check [Architecture#Property View](Architecture#property-view).
+
 # Package
 
 Your Package is defined in [PackageConfig.json](Package-Configuration) file.
 All widgets with the same package will be listed together in Widget List.
+
+To learn more about Property View, please check [Architecture#Package](Architecture#package).

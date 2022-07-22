@@ -38,6 +38,9 @@ Please read the document for more detail information.
 
 An HTML file (in case you use JavaScript) or a compiled command-line tool (C++, Objective-C, C#, ...) to run in a separate process.
 
+You can learn the [how to package your widgets for publication](Publish-Your-Package).
+
+
 ## Package Unique Identifier
 
 Every Package must have a unique identifier in Creator Central.

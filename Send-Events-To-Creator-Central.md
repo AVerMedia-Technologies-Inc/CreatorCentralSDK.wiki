@@ -223,7 +223,7 @@ The payload object contains the following members:
 
 ## Change Widget State
 
-The package can change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](PackageConfiguration.md)
+The package can change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](Package-Configuration)
 
 ``` json
 {

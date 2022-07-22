@@ -1,4 +1,6 @@
-You can find some different widgets written in different programming languages. 
+You can find some different widgets written in different programming languages.
+
+You can learn the [how to package your widgets for publication](Publish-Your-Package).
 
 # Sample packages for V2 SDK
 
