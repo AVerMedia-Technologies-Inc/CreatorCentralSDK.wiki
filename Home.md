@@ -18,7 +18,7 @@ Please come back and check our documents when possible.
 - Read [Registration Flow](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Registration-Flow) to understand how to start interaction with Creator Central.
 - You can [send events](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Send-Events-To-Creator-Central) to Creator Central and [receive events](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Receive-Events-from-Creator-Central) from Creator Central.
 - We have some [sample widgets](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Samples) that can help you start your custom widgets.
-- Get your [AX devices with Creator Central](https://www.avermedia.com/gaming/creatorcentral) or try our simulator in [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases).
+- Get your [AX devices with Creator Central](https://www.avermedia.com/tw/product-detail/AX310) or try our simulator in [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases).
 
 # Downloads
 ## Creator Central Installer
