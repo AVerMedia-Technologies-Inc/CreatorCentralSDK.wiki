@@ -20,3 +20,10 @@ Please come back and check our documents when possible.
 - We have some [sample widgets](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Samples) that can help you start your custom widgets.
 - Get your [AX devices with Creator Central](https://www.avermedia.com/gaming/creatorcentral) or try our simulator in [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases).
 
+# Downloads
+## Creator Central Installer
+- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.3_22072617.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/AVerMedia_Creator_Central_Installer_v1.1.2.3_22072617.zip)
+- macOS [AVerMedia.Creator.Central_V1.1.2.3.pkg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/AVerMedia.Creator.Central_V1.1.2.3.pkg.zip)
+## Creator Central Simulator
+- Windows [Creator.Central.Simulator_v1.0.0.3.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/Creator.Central.Simulator_v1.0.0.3.zip)
+- macOS [CreatorCentralSimulator_v1.0.0.3.dmg](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/CreatorCentralSimulator_v1.0.0.3.dmg)
