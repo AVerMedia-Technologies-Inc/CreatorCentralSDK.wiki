@@ -22,7 +22,7 @@ Please come back and check our documents when possible.
 
 # Downloads
 ## Creator Central Installer
-- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.3_22072617.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/AVerMedia_Creator_Central_Installer_v1.1.2.3_22072617.zip)
+- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.5.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.3/AVerMedia_Creator_Central_Installer_v1.1.2.5.zip)
 - macOS [AVerMedia.Creator.Central_V1.1.2.3.pkg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/AVerMedia.Creator.Central_V1.1.2.3.pkg.zip)
 ## Creator Central Simulator
 - Windows [Creator.Central.Simulator_v1.0.0.3.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/Creator.Central.Simulator_v1.0.0.3.zip)
