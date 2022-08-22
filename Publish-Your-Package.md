@@ -22,6 +22,7 @@ Check our [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentra
 
 A standard package for Creator Central is a zipped file with extension `creatorCentral`. It usually looks like this. 
 ![creator central package file format](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/creator_central_package.png)
+
 You can zip your package into a single file and rename the extension to `creatorCentrl`. 
 
 You can downalod a [sample package](https://github.com/AVerMedia-Technologies-Inc/IFTTT/blob/main/Release/com.avermedia.ifttt.creatorCentral) file from our [IFTTT Webhooks](https://github.com/AVerMedia-Technologies-Inc/IFTTT) project and unzip it with any file archive utility.
