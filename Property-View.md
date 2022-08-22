@@ -1,5 +1,4 @@
-A Property View is a HTML5 webpage and designed to be a configuration panel for a Widget.
-Creator Central will load your property view page in a Chromium-based browser container.
+A Property View is a HTML 5 web page and designed to be a configuration panel for a Widget.
 
 # Interaction with Creator Central
 
@@ -17,7 +16,7 @@ The Package can also use [sendToPropertyView](Send-Events-To-Creator-Central#sen
 Creator Central can help you keep some important data such as user configurations or tokens.
 
 When the Property View is displayed, a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event will be given.
-The Property View can use this information to display its settings in its webpage.
+The Property View can use this information to display its settings in its web page.
 
 You can use [setWidgetSettings](Send-Events-To-Creator-Central#set-widget-settings) to save settings for the widget's instance persistently.
 The package will also automatically receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event with the new settings.
@@ -35,3 +34,24 @@ Please consider to apply the CSS we provided. This make the Property View more c
 # Debugging
 
 Yo can use Google Chrome's web developer tools to debug your property view pages.
+
+To enable the HTML remote debugger in Creator Central.
+
+### Windows
+
+- Close and leave Creator Central
+- Open Registry Editor
+- Find `HKEY_CURRENT_USER\SOFTWARE\AVerMedia\CreatorCentral`
+- Add a DWORD (32-bit) value named `ax_html_remote_enabled` and set hex value to 1.
+- Start Creator Central
+- Open your Google Chrome browser and navigate to localhost:42789
+
+### macOS
+
+- Close and leave Creator Central
+- Use the following command in the Terminal.
+```
+defaults write com.avermedia.AVerMedia-Creator-Central ax_html_remote_enabled -bool YES
+```
+- Start Creator Central
+- Open your Google Chrome browser and navigate to localhost:42789
