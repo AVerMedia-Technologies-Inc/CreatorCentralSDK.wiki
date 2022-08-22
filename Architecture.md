@@ -87,4 +87,4 @@ Please note that it is different from its own identifier defined in [Package Con
 A Property View is a HTML5 webpage and designed to be a configuration panel for a Widget.
 Creator Central will load your property view page in a Chromium-based browser container.
 
-Check [Property View](Property-View.md) for more detail information.
+Check [Property View](Property-View) for more detail information.
