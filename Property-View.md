@@ -26,9 +26,20 @@ But we recommend you to only use this in your Package.
 
 # Elements
 
+We recommend using our integrated CSS which includes all supported HTML elements style.
+Here are some commonly used components. 
+- [Input Field](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#input-field)
+- [Combobox](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#combobox)
+- [Radio](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#radio)
+- [Checkbox](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#checkbox)
+- [Textarea](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#textarea)
+- [Integrated elements](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample#integrated-elements)
+
+You can find demo codes in our [PropertyViewSample](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample) project.
+
 # Sample
 
-You can download the Property View Template for your development here.
+You can download the [PropertyViewSample](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample) for your development.
 Please consider to apply the CSS we provided. This make the Property View more consistent to our users.
 
 # Debugging
