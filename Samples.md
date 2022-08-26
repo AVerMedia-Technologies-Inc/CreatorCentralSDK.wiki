@@ -15,6 +15,8 @@ that include a simple digital/analog clock widget.
 ## IFTTT Webhooks for AVerMedia Creator Central
 [IFTTT](https://github.com/AVerMedia-Technologies-Inc/IFTTT) is another JavaScript widget. It add IFTTT Webhooks widgets to your Creator Central.
 
+## Property View Sample
+[Property View Sample](https://github.com/AVerMedia-Technologies-Inc/PropertyViewSample) is a Property View CSS demonstration project. You can take it as a template for your own creation.
 
 # Sample packages for V1 SDK
 
