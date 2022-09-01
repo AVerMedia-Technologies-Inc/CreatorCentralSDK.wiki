@@ -14,6 +14,7 @@ The following events are exclusive to Package:
 | Event                                              | Description                                               |
 |----------------------------------------------------|-----------------------------------------------------------|
 | [changeTitle](#change-widget-title)                | Change widget's title of a specific state.                |
+| [changeIcon](#change-widget-icon)                  | Change widget's image of a specific state.                |
 | [changeImage](#change-widget-image)                | Change widget's image displayed now.                      |
 | [changeState](#change-widget-state)                | Apply the state to an instance of a widget.               |
 | [changeFontAttribute](#change-widget-title-style)  | Change widget's fonts and attributes.                     |
@@ -52,6 +53,7 @@ Similarly, the package will automatically receive a [didReceiveWidgetSettings](R
 | context | A unique identifier of the widget's instance.                        |
 | payload | A JSON object which is persistently saved for the widget's instance. |
 
+This API has been introduced in SDK 2.0.
 
 ## Get Widget Settings
 
@@ -68,7 +70,9 @@ The package and property view can request the persistent data stored for the wid
 | event   | getWidgetSettings                             |
 | context | A unique identifier of the widget's instance. |
 
-The package and property view will receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event containing the settings for this widget:
+The package and property view will receive a [didReceiveWidgetSettings](Receive-Events-from-Creator-Central#on-widget-settings-arrived) event containing the settings for this widget.
+
+This API has been introduced in SDK 2.0.
 
 ## Set Package Settings
 
@@ -93,6 +97,8 @@ The package and property view can use this event to save tokens that should be a
 Please keep in your mind: when the package uses this API, the Property View will automatically receive a [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) callback with the new settings. 
 Similarly, when the Property View uses this API, the package will also receive a [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) callback with the new settings.
 
+This API has been introduced in SDK 2.0.
+
 
 ## Get Package Settings
 
@@ -110,8 +116,9 @@ The package and Property View can request the persistent data which available to
 | event   | getPackageSettings                        |
 | context | The package's UUID in PackageConfig.json. |
 
-The package or Property View will receive an event [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) containing the global settings:
+The package or Property View will receive an event [didReceivePackageSettings](Receive-Events-from-Creator-Central#on-package-settings-arrived) containing the global settings.
 
+This API has been introduced in SDK 2.0.
 
 ## Send Log
 
@@ -137,6 +144,7 @@ The payload object contains the following members:
 |---------|--------------------------------------|
 | message | A string to write to the logs file.  |
 
+This API has been introduced in SDK 2.0.
 
 ## Open Url
 
@@ -162,12 +170,13 @@ The payload object contains the following members:
 |---------|---------------------------|
 | url     | A url to external website |
 
+This API has been introduced in SDK 2.0.
 
 # Package Only Events
 
 ## Change Widget Title
 
-The package can send a `changeTitle` event to the Creator Central application to change the title displayed on the display view of widget for a specific state.
+The package can send a `changeTitle` event to the Creator Central application to change the state title displayed on the display view.
 
 ``` json 
 {
@@ -193,6 +202,37 @@ The payload object contains the following members:
 | state   | A zero-based integer value representing the state of a widget with multiple states. |
 | title   | The title to display.                                                               |
 
+This API has been introduced in SDK 2.0.
+
+## Change Widget Icon
+
+The package can send a `changeIcon` event to the Creator Central application to change the state image displayed on the display view of widget.
+
+``` json 
+{
+    "event": "changeIcon", 
+    "context": "<uniqueIdentifier>",
+    "payload": {
+        "image": "<base64 encoded image>",
+        "state": 0
+    }
+}
+```
+
+| Members | Description                                   |
+|---------|-----------------------------------------------|
+| event   | changeImage                                   |
+| context | A unique identifier of the widget's instance. |
+| payload | A JSON object                                 |
+
+The payload object contains the following members:
+
+| Payload   | Description                                                                             |
+|-----------|-----------------------------------------------------------------------------------------|
+| image     | The image to display encoded in base64 with the image format declared in the mime type. |
+| state     | A zero-based integer value representing the state of a widget with multiple states.     |
+
+This API will be available in SDK 2.0.4.
 
 ## Change Widget Image
 
@@ -220,6 +260,7 @@ The payload object contains the following members:
 |-----------|-----------------------------------------------------------------------------------------|
 | image     | The image to display encoded in base64 with the image format declared in the mime type. |
 
+This API has been introduced in SDK 2.0.
 
 ## Change Widget State
 
@@ -247,6 +288,7 @@ The payload object contains the following members:
 |---------|-------------------------------------------------------------------------------------|
 | state   | A zero-based integer value representing the state of a widget with multiple states. |
 
+This API has been introduced in SDK 2.0.
 
 ## Change Widget Title Style
 
@@ -286,6 +328,7 @@ The payload object contains the following members:
 | italic     | Required | Show the title with italic style.                                                       |
 | underLine  | Required | Show the title with underline style.                                                    |
 
+This API has been introduced in SDK 2.0.2.
 
 ## Change Widget Action Effect
 
@@ -315,6 +358,7 @@ The payload object contains the following members:
 | type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
 | image    | Optional | The image to display encoded in base64 with the image format declared in the mime type.                                                                                                                |
 
+This API has been introduced in SDK 2.0.2.
 
 ## Get Widget Title
 
@@ -334,6 +378,7 @@ Request the title list of the widget's instance.
 
 The package and Property View will receive a [didReceiveWidgetTitle](Receive-Events-from-Creator-Central#on-widget-title-arrived) event containing the settings.
 
+This API has been introduced in SDK 2.0.2.
 
 ## Get Widget Icon
 
@@ -353,6 +398,7 @@ Request the icon list of the widget's instance.
 
 The package and Property View will receive a [didReceiveWidgetIcon](Receive-Events-from-Creator-Central#on-widget-icon-arrived) event containing the settings.
 
+This API has been introduced in SDK 2.0.2.
 
 ## Get Widget Title Style
 
@@ -372,6 +418,7 @@ The package can request the icon list of an instance of widget using the `getFon
 
 The package and Property View will receive a [didReceiveFontAttribute](Receive-Events-from-Creator-Central#on-widget-title-style-arrived) event containing the settings.
 
+This API has been introduced in SDK 2.0.2.
 
 ## Send To Property View
 
@@ -395,6 +442,7 @@ The package can send a payload to the Property View using the `sendToPropertyVie
 
 The property view will receive a [sendToPropertyView](Receive-Events-from-Creator-Central#on-property-message-received) event containing the payload.
 
+This API has been introduced in SDK 2.0.
 
 # Property View Only Events
 ## Send To Package
@@ -417,3 +465,5 @@ The property view can send a payload to the package using the `sendToPackage` ev
 | payload | A JSON object                                 |
 
 The package will receive a [sendToPackage](Receive-Events-from-Creator-Central#on-package-message-arrived) event containing the payload.
+
+This API has been introduced in SDK 2.0.
