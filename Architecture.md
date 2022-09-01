@@ -81,6 +81,13 @@ You can follow the [same rule](#package-unique-identifier) for the Package.
 Creator Central will give every widget a `context` and will use it to identify them.
 Please note that it is different from its own identifier defined in [Package Configuration](Package-Configuration).
 
+## States
+
+A widget can have multiple states. For example, a switch widget can have an ON state and an OFF state. You can directly provide two icon resource files and use [changeState](Send-Events-To-Creator-Central#change-widget-state) to switch between them.
+
+## Layouts
+
+A widget can have multiple layouts. You may design a widget with different aspect ratios or use multiple grids. For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. Creator Central will help user to choose any of them.
 
 # Property View
 
