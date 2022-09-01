@@ -54,6 +54,7 @@ This event will be sent to Package and Property View under the following scenari
 | context | A unique identifier of the widget's instance.  |
 | payload | A JSON data contains persistently stored data. |
 
+This API has been introduced in SDK 2.0.
 
 ## On Package Settings Arrived
 
@@ -71,6 +72,7 @@ A `didReceivePackageSettings` event will be received after sending the [getPacka
 | event   | didReceivePackageSettings                      |
 | payload | A JSON data contains persistently stored data. | 
 
+This API has been introduced in SDK 2.0.
 
 # Events can be received in Package only
 
@@ -102,6 +104,7 @@ The payload object contains the following members:
 |---------|--------------------------------------------------------------------------------------------------------------|
 | state   | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
+This API has been introduced in SDK 2.0.
 
 ## Action Up
 
@@ -131,6 +134,7 @@ The payload object contains the following members:
 |-----------|--------------------------------------------------------------------------------------------------------------|
 | state     | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
+This API has been introduced in SDK 2.0.
 
 ## Action Triggered
 
@@ -160,6 +164,7 @@ The payload object contains the following members:
 |----------|--------------------------------------------------------------------------------------------------------------|
 | state    | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
+This API has been introduced in SDK 2.0.
 
 ## Widget Appear
 
@@ -194,6 +199,7 @@ The payload object contains the following members:
 | state    | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 | settings | This JSON object contains data that widget can set and are stored persistently.                              |
 
+This API has been introduced in SDK 2.0.
 
 ## Widget Disappear
 
@@ -226,6 +232,7 @@ The payload object contains the following members:
 |---------|--------------------------------------------------------------------------------------------------------------|
 | state   | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
 
+This API has been introduced in SDK 2.0.
 
 ## Property View Appear
 
@@ -245,6 +252,7 @@ The package will receive `propertyViewDidAppear` event when the Property View is
 | event   | propertyViewDidAppear                         |
 | context | A unique identifier of the widget's instance. |
 
+This API has been introduced in SDK 2.0.
 
 ## Property View Disappear
 
@@ -264,6 +272,7 @@ The package will receive `propertyViewDidDisappear` event when the Property View
 | event   | propertyViewDidDisappear                      |
 | context | A unique identifier of the widget's instance. |
 
+This API will be available in SDK 2.0.4.
 
 ## On Package Message Arrived
 
@@ -287,6 +296,7 @@ The package will receive a `sendToPackage` event when the property view sends a 
 
 When the package received this event, it will change the properties or data of a specific widget based on the JSON object.
 
+This API has been introduced in SDK 2.0.
 
 ## On Widget Title Arrived
 
@@ -310,6 +320,7 @@ The package will receive `didReceiveWidgetTitle` event when:
 | context | A unique identifier of the widget's instance.   |
 | payload | A JSON data contains the array of widget title. | 
 
+This API has been introduced in SDK 2.0.2.
 
 ## On Widget Icon Arrived
 
@@ -332,6 +343,8 @@ The package will receive `didReceiveWidgetIcon` event when:
 | event   | didReceiveWidgetIcon                           |
 | context | A unique identifier of the widget's instance.  |
 | payload | A JSON data contains the array of widget icon. | 
+
+This API has been introduced in SDK 2.0.2.
 
 ## On Widget Title Style Arrived
 
@@ -363,8 +376,9 @@ The package will receive `didReceiveFontAttribute` event when:
 | context | A unique identifier of the widget's instance.  |
 | payload | A JSON data contains the attributes of widget. | 
 
+This API has been introduced in SDK 2.0.2.
 
-# Events can be received in Package and Property View
+# Events can be received in Property View only
 
 ## On Property Message Received
 
@@ -385,3 +399,5 @@ The property view will receive a `sendToPropertyView` event when the package sen
 | event   | sendToPropertyView                            |
 | context | A unique identifier of the widget's instance. |
 | payload | A JSON data                                   |
+
+This API has been introduced in SDK 2.0.
