@@ -69,7 +69,7 @@ You can also use [setPackageSettings](Send-Events-To-Creator-Central#set-package
 
 # Widgets
 
-A package can have one or multiple widgets in its [Package Configuration](Package-Configuration).
+A package can have one or multiple widgets in its [Package Configuration](Package-Configuration#widgets).
 Developers must define these widgets correctly for Creator Central.
 Please read the documents or check our [samples](Samples).
 
@@ -85,11 +85,11 @@ Please note that it is different from its own identifier defined in [Package Con
 
 ## States
 
-A widget can have multiple states. For example, a switch widget can have an ON state and an OFF state. You can directly provide two icon resource files and use [changeState](Send-Events-To-Creator-Central#change-widget-state) to switch between them.
+A widget can have multiple [states](Package-Configuration#states). For example, a switch widget can have an ON state and an OFF state. You can directly provide two icon resource files and use [changeState](Send-Events-To-Creator-Central#change-widget-state) to switch between them.
 
 ## Layouts
 
-A widget can have multiple layouts. You may design a widget with different aspect ratios or use multiple grids. For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. Creator Central will help user to choose any of them.
+A widget can have multiple [layouts](Package-Configuration#layouts). You may design a widget with different aspect ratios or use multiple grids. For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. Creator Central will help user to choose any of them.
 
 # Property View
 
