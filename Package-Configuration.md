@@ -1,4 +1,5 @@
-Here is an example of [PackageConfig.json](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox/blob/main/Source/PackageConfig.json) file from our [NumberToolbox](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox) sample.
+Here is an example of [PackageConfig.json](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox/blob/main/Source/PackageConfig.json) file from our [NumberToolbox](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox) sample. You can find more sample projects in our [Samples](Samples)
+
 Developers should modify the fields for your Package/Widget.
 
 ``` json 
