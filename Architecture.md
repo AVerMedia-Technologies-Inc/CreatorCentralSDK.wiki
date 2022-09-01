@@ -23,6 +23,8 @@ Those events include user [press down](Receive-Events-from-Creator-Central#actio
 Creator Central is an application that runs on Windows and macOS, So it supports cross-platform packages for Windows and macOS.
 These packages can be executables written in JavaScript, C++ or other programming languages.
 
+For widgets use executable format, we recommand you to consider to separate Windows and macOS into different packages. There are many studies that suggest people prefer smaller apps more than larger ones. So before you package and publish your app, try to remove anything not necessary from your package.
+
 # Package
 ![package components](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/02_package_components.png)
 
