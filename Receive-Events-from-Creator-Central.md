@@ -1,10 +1,12 @@
-When Creator Central loads the Package, it will send events to them.
+Once a plugin is loaded by the Creator Central app, and the user sets some keys to use the Widget, 
+the Package will receive some events. Similarly, when a Property View is displayed, it will receive some events.
+
 Both the Package and the Property View can receive these events:
 
-| Event                                                     | Description                                                                                     |
-|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| [didReceiveWidgetSettings](#on-widget-settings-arrived)   | When a widget is displayed or a widget setting is changed. You can also send a [getWidgetSettings](Send-Events-To-Creator-Central#get-widget-settings) to receive this event.                                      |
-| [didReceivePackageSettings](#on-package-settings-arrived) | When a [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event is sent. |
+| Event                                                     | Description                                                                                                                                                                   |
+|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [didReceiveWidgetSettings](#on-widget-settings-arrived)   | When a widget is displayed or a widget setting is changed. You can also send a [getWidgetSettings](Send-Events-To-Creator-Central#get-widget-settings) to receive this event. |
+| [didReceivePackageSettings](#on-package-settings-arrived) | When a [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event is sent.                                                                               |
 
 These events will be sent to Package only. 
 
@@ -17,10 +19,10 @@ These events will be sent to Package only.
 | [widgetWillDisappear](#widget-disappear)                  | When switching profile, an instance of a widget will be invisible.                                                      |
 | [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                                       |
 | [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                                       |
-| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](Send-Events-To-Creator-Central#send-to-package).                             |
 | [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.       | 
 | [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.           |
 | [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](Send-Events-To-Creator-Central#get-widget-title-style) event is sent or user changes the style. |
+| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](Send-Events-To-Creator-Central#send-to-package).                             |
 
 The Property View will receive these events. The Package won't receive them.
 
@@ -274,30 +276,6 @@ The package will receive `propertyViewDidDisappear` event when the Property View
 
 This API will be available in SDK 2.0.4.
 
-## On Package Message Arrived
-
-The package will receive a `sendToPackage` event when the property view sends a [sendToPackage](Send-Events-To-Creator-Central#send-to-package) event:
-
-``` json
-{
-    "widget": "com.avermedia.example.widget1",
-    "event": "sendToPackage",
-    "context": "<uniqueIdentifier>",
-    "payload": { }
-}
-```
-
-| Members | Description                                   |
-|---------|-----------------------------------------------|
-| widget  | The widget's UUID in PackageConfig.json.      |
-| event   | sendToPackage                                 |
-| context | A unique identifier of the widget's instance. |
-| payload | A JSON data                                   |
-
-When the package received this event, it will change the properties or data of a specific widget based on the JSON object.
-
-This API has been introduced in SDK 2.0.
-
 ## On Widget Title Arrived
 
 The package will receive `didReceiveWidgetTitle` event when:
@@ -377,6 +355,30 @@ The package will receive `didReceiveFontAttribute` event when:
 | payload | A JSON data contains the attributes of widget. | 
 
 This API has been introduced in SDK 2.0.2.
+
+## On Package Message Arrived
+
+The package will receive a `sendToPackage` event when the property view sends a [sendToPackage](Send-Events-To-Creator-Central#send-to-package) event:
+
+``` json
+{
+    "widget": "com.avermedia.example.widget1",
+    "event": "sendToPackage",
+    "context": "<uniqueIdentifier>",
+    "payload": { }
+}
+```
+
+| Members | Description                                   |
+|---------|-----------------------------------------------|
+| widget  | The widget's UUID in PackageConfig.json.      |
+| event   | sendToPackage                                 |
+| context | A unique identifier of the widget's instance. |
+| payload | A JSON data                                   |
+
+When the package received this event, it will change the properties or data of a specific widget based on the JSON object.
+
+This API has been introduced in SDK 2.0.
 
 # Events can be received in Property View only
 
