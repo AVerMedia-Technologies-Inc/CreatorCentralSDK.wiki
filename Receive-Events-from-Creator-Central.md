@@ -3,7 +3,7 @@ Both the Package and the Property View can receive these events:
 
 | Event                                                     | Description                                                                                     |
 |-----------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| [didReceiveWidgetSettings](#on-widget-settings-arrived)   | When a widget is displayed or a widget setting is changed.                                      |
+| [didReceiveWidgetSettings](#on-widget-settings-arrived)   | When a widget is displayed or a widget setting is changed. You can also send a [getWidgetSettings](Send-Events-To-Creator-Central#get-widget-settings) to receive this event.                                      |
 | [didReceivePackageSettings](#on-package-settings-arrived) | When a [getPackageSettings](Send-Events-To-Creator-Central#get-package-settings) event is sent. |
 
 These events will be sent to Package only. 
