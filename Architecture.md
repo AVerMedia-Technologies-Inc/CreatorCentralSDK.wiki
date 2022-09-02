@@ -91,6 +91,16 @@ A widget can have multiple [states](Package-Configuration#states). For example, 
 
 A widget can have multiple [layouts](Package-Configuration#layouts). You may design a widget with different aspect ratios or use multiple grids. For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. Creator Central will help user to choose any of them.
 
+## Effects
+
+There are 3 effects provided by Creator Central: **press**, **invalid** and **clear**.
+
+![widget action effects](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main//v2/images/widget-action-effect.png)
+
+All widgets will be loaded with clear effect. 
+You can use [changeActionEffect](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Send-Events-To-Creator-Central#change-widget-action-effect) to change effects.
+
+
 # Property View
 
 A Property View is a HTML5 webpage and designed to be a configuration panel for a Widget.
