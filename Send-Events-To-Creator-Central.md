@@ -265,7 +265,7 @@ This API has been introduced in SDK 2.0.
 
 ## Change Widget State
 
-The package can change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](Package-Configuration#states)
+The package can send `changeState` to change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](Package-Configuration#states)
 
 ``` json
 {
@@ -333,7 +333,7 @@ This API has been introduced in SDK 2.0.2.
 
 ## Change Widget Action Effect
 
-The package can send a `changeActionEffect` event to Creator Central application to change the effect displayed on the display view of widget.
+The package can send a `changeActionEffect` event to Creator Central application to change the effect displayed on the display view of widget. You can check [Widget Effects](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Architecture#effects) for more detail information.
 
 ``` json
 {
