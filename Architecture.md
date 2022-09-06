@@ -76,32 +76,16 @@ Please read the documents or check our [samples](Samples).
 Each Widget must also have its own Unique Identifier for the Creator Central application to identify widgets in the same package.
 We strongly suggest to name your identifier in **reverse-DNS** format.
 You can follow the [same rule](#package-unique-identifier) for the Package.
-
-
 ## Context
 
 Creator Central will give every widget a `context` and will use it to identify them.
 Please note that it is different from its own identifier defined in [Package Configuration](Package-Configuration).
 
-## States
+## Display View
 
-A widget can have multiple [states](Package-Configuration#states). For example, a switch widget can have an ON state and an OFF state. You can directly provide two icon resource files and use [changeState](Send-Events-To-Creator-Central#change-widget-state) to switch between them.
+A Display View is a Widget's front end view to users. Check [Display View](Display-View) for more detail information.
 
-## Layouts
-
-A widget can have multiple [layouts](Package-Configuration#layouts). You may design a widget with different aspect ratios or use multiple grids. For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. Creator Central will help user to choose any of them.
-
-## Effects
-
-There are 3 effects provided by Creator Central: **press**, **invalid** and **clear**.
-
-![widget action effects](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main//v2/images/widget-action-effect.png)
-
-All widgets will be loaded with clear effect. 
-You can use [changeActionEffect](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Send-Events-To-Creator-Central#change-widget-action-effect) to change effects.
-
-
-# Property View
+## Property View
 
 A Property View is a HTML5 webpage and designed to be a configuration panel for a Widget.
 Creator Central will load your property view page in a Chromium-based browser container.
