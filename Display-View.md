@@ -1,0 +1,1 @@
+A Display View is a Widget's front end view to users.
