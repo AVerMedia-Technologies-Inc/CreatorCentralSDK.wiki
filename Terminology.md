@@ -24,12 +24,14 @@ The light switch widget can set different icons in the Display View to indicate 
 Take CPU usage widget as another example, it will show cpu usage value with color in the Display View.
 A user can identify the cpu loading by the value and color of the widget's Display View.
 
+To learn more about Display View, please check [Display View](Display-View).
+
 # Property View
 
 Property View is a property configuration panel. When user selected one widget in Panel, it will show its own properties here.
 A widget can use these properties to change its icon, title or other configurations.
 
-To learn more about Property View, please check [Architecture#Property View](Architecture#property-view).
+To learn more about Property View, please check [Property View](Property-View).
 
 # Package
 
