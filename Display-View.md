@@ -21,7 +21,17 @@ A widget can have multiple [layouts](Package-Configuration#layouts).
 You may design a widget with different aspect ratios or use multiple grids.
 Creator Central will help user to choose any of them.
 
-For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one. 
+For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one.
+
+The table shows how many pixels are used per width and height.
+
+| Grid | Width | Height |
+|:----:|:-----:|:------:|
+|  1   |  150  |  108   |
+|  2   |  308  |  224   |
+|  3   |  466  |  340   |
+|  4   |  624  |  456   |
+|  5   |  782  |  ---   |
 
 # Layers
 
