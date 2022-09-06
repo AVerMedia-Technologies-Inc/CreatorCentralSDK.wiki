@@ -177,6 +177,7 @@ This API has been introduced in SDK 2.0.
 ## Change Widget Title
 
 The package can send a `changeTitle` event to the Creator Central application to change the state title displayed on the display view of the widget.
+Check [here](Display-View#state-title) to find out more.
 
 ``` json 
 {
@@ -207,6 +208,7 @@ This API has been introduced in SDK 2.0.
 ## Change Widget Icon
 
 The package can send a `changeIcon` event to the Creator Central application to change the state image displayed on the display view of widget.
+Check [here](Display-View#state-image) to find out more.
 
 ``` json 
 {
@@ -237,7 +239,7 @@ This API will be available in SDK 2.0.4.
 ## Change Widget Image
 
 The package can send a `changeImage` event to the Creator Central application to change the image displayed on the display view of widget.
-Please note that the image is on top of your widget title and icon and it has no states.
+Please note that the image is on top of your widget title and icon and it has no states. Check [here](Display-View#image) to find out more.
 
 ``` json 
 {
@@ -265,7 +267,9 @@ This API has been introduced in SDK 2.0.
 
 ## Change Widget State
 
-The package can send `changeState` to change the state of a widget that supports multiple states. These states are defined in [PackageConfig.json](Package-Configuration#states)
+The package can send `changeState` to change the state of a widget that supports multiple states.
+These states are defined in [PackageConfig.json](Package-Configuration#states).
+Check [here](Display-View#states) to find out more.
 
 ``` json
 {
@@ -333,7 +337,8 @@ This API has been introduced in SDK 2.0.2.
 
 ## Change Widget Action Effect
 
-The package can send a `changeActionEffect` event to Creator Central application to change the effect displayed on the display view of widget. You can check [Widget Effects](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Architecture#effects) for more detail information.
+The package can send a `changeActionEffect` event to Creator Central application to change the effect displayed on the display view of widget.
+You can check [Widget Effects](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Display-View#action-effect) for more detail information.
 
 ``` json
 {
