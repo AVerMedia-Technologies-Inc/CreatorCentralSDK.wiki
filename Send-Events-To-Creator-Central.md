@@ -362,7 +362,7 @@ The payload object contains the following members:
 | Payload  | Required | Description                                                                                                                                                                                            |
 |----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
-| image    | Optional | The image to display encoded in base64 with the image format declared in the mime type.                                                                                                                |
+| image    | Optional | The image to display encoded in base64 with the image format declared in the mime type. <br />Note: If no image is provided, Creator Central will use default icon/state image directly.               |
 
 This API has been introduced in SDK 2.0.2.
 
