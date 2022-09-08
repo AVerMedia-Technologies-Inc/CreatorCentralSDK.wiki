@@ -345,8 +345,7 @@ You can check [Widget Effects](https://github.com/AVerMedia-Technologies-Inc/Cre
     "event": "changeActionEffect",
     "context": "<uniqueIdentifier>",
     "payload": {
-        "type": "press|clear|invalid|inactive", 
-        "image": "<base64 encoded image>"
+        "type": "press|clear|invalid|inactive"
     }
 }
 ```
@@ -362,7 +361,8 @@ The payload object contains the following members:
 | Payload  | Required | Description                                                                                                                                                                                            |
 |----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
-| image    | Optional | The image to display encoded in base64 with the image format declared in the mime type. <br />Note: If no image is provided, Creator Central will use default icon/state image directly.               |
+
+If you want to change the icon itself, please use [changeIcon](#change-widget-icon).
 
 This API has been introduced in SDK 2.0.2.
 
