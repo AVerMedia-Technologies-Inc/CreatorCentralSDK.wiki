@@ -1,7 +1,7 @@
 **Welcome to the Creator Central SDK Wiki!**
 
 ![](https://img.shields.io/badge/SDK-2.0.3-yellow)
-![](https://img.shields.io/badge/Creator%20Central-1.1.2.5-orange)
+![](https://img.shields.io/badge/Creator%20Central-1.1.2.10-orange)
 ![](https://img.shields.io/badge/Simulator-1.0.0.4-blue)
 
 We will describe how you can create widgets to enhance of the ability of AVerMedia Creator Central application.
@@ -24,8 +24,8 @@ Please come back and check our documents when possible.
 
 # Downloads
 ## Creator Central Installer
-- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.5.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.3/AVerMedia_Creator_Central_Installer_v1.1.2.5.zip)
-- macOS [AVerMedia.Creator.Central_V1.1.2.3.pkg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/AVerMedia.Creator.Central_V1.1.2.3.pkg.zip)
+- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.10.exe](https://storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central_V1.1.2.10.exe)
+- macOS [AVerMedia.Creator.Central_V1.1.2.10.pkg.zip](https://storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central_V1.1.2.10.pkg.zip)
 ## Creator Central Simulator
 - Windows [Creator.Central.Simulator_v1.0.0.4.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.3/Creator.Central.Simulator_v1.0.0.4.zip)
 - macOS [CreatorCentralSimulator_v1.0.0.3.dmg](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/CreatorCentralSimulator_v1.0.0.3.dmg)
