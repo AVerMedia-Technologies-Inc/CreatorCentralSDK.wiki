@@ -1,8 +1,8 @@
 **Welcome to the Creator Central SDK Wiki!**
 
-![](https://img.shields.io/badge/SDK-2.0.3-yellow)
+![](https://img.shields.io/badge/SDK-2.0.4-yellow)
 ![](https://img.shields.io/badge/Creator%20Central-1.1.2.10-orange)
-![](https://img.shields.io/badge/Simulator-1.0.0.4-blue)
+![](https://img.shields.io/badge/Simulator-1.0.0.5-blue)
 
 We will describe how you can create widgets to enhance of the ability of AVerMedia Creator Central application.
 
