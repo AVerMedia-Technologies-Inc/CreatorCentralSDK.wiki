@@ -48,16 +48,16 @@ Yo can use Google Chrome's web developer tools to debug your property view pages
 
 To enable the HTML remote debugger in Creator Central.
 
-### Windows
+### Creator Central for Windows
 
 - Close and leave Creator Central
 - Open Registry Editor
 - Find `HKEY_CURRENT_USER\SOFTWARE\AVerMedia\CreatorCentral`
 - Add a DWORD (32-bit) value named `ax_html_remote_enabled` and set hex value to 1.
 - Start Creator Central
-- Open your Google Chrome browser and navigate to localhost:42789
+- Open your Google Chrome browser and navigate to **localhost:42789**
 
-### macOS
+### Creator Central for macOS
 
 - Close and leave Creator Central
 - Use the following command in the Terminal.
@@ -65,4 +65,9 @@ To enable the HTML remote debugger in Creator Central.
 defaults write com.avermedia.AVerMedia-Creator-Central ax_html_remote_enabled -bool YES
 ```
 - Start Creator Central
-- Open your Google Chrome browser and navigate to localhost:42789
+- Open your Google Chrome browser and navigate to **localhost:42789**
+
+### Creator Central Simulator
+
+Follow above instructions on your platflam. DevTools is enabled by default.
+You cab open your Google Chrome and navigate to **localhost:42788**
