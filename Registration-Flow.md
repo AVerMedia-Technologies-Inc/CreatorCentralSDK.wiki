@@ -150,7 +150,7 @@ The `info` argument used in the registration flow is a JSON object like:
 
 | Application Members | Description                                                                                                                                                                        |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| language            | In which language used by Creator Central now. <ul><li>`en`: English</li><li>`ja`: Japanese</li><li>`zh_tw`: Tradition Chinese</li><li>`de`: German</li><li>`ko`: Korean</li></ul> |
+| language            | In which language used by Creator Central now. <ul><li>`en`: English</li><li>`ja`: Japanese</li><li>`zh_tw`: Tradition Chinese</li><li>`zh_cn`: Simplified Chinese</li><li>`de`: German</li><li>`ko`: Korean</li></ul> |
 | platform            | On which platform the Creator Central is running. <ul><li>`win`: Windows 10 and above.</li><li>`mac`: macOS 11 and above.</li></ul>                                                |
 | platformVersion     | The operation system version.                                                                                                                                                      |
 | version             | The Creator Central application version.                                                                                                                                           |
