@@ -59,6 +59,10 @@ After performing these two steps, the package should receive the events through 
 websocket.onmessage = function(evt)
 ```
 
+## Registeration timeout
+
+A minimal registration timeout, 5 seconds, is set by Creator Central. 
+If your package is launched but not registered to Creator Central, we will remove your package from Creator Central.
 
 # Compiled package Registration
 
@@ -75,6 +79,10 @@ foo.exe -port port -packageUUID packageUUID -registerEvent registerEvent -info i
 | registerEvent | A registration key string that should be used once the WebSocket is opened.        |
 | info          | A JSON object containing Creator Central information.                              |
 
+## Registration timeout
+
+A minimal registration timeout, 5 seconds, is set by Creator Central. 
+If your package is launched but not registered to Creator Central, we will remove your package from Creator Central.
 
 # Property View Registration
 
@@ -130,6 +138,9 @@ After performing these two steps, the package should receive the events through 
 ``` js
 websocket.onmessage = function(evt)
 ```
+
+## Registration timeout
+Currently we don't have registration timeout for Property View.
 
 # Creator Central Info
 
