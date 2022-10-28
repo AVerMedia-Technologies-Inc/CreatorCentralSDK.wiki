@@ -170,10 +170,10 @@ This API has been introduced in SDK 2.0.
 
 ## Widget Appear
 
-The package will receive `willAppear` event when:
-- A user switches profiles.
+The package will receive `wigetWillAppear` event when:
+- A user switches profiles that contains the widget.
 - A user drags a widget from Widget List to Panel.
-- Creator Central is started
+- Creator Central is started and load the profile that contains the widget.
 
 ``` json
 {
@@ -205,10 +205,9 @@ This API has been introduced in SDK 2.0.
 
 ## Widget Disappear
 
-The package will receive `willDisappear` event when:
+The package will receive `widgetWillDisappear` event when:
 - A user switches profiles.
 - A user deletes a widget.
-- An instance of a widget becomes invisible
 
 ``` json
 {
@@ -274,7 +273,7 @@ The package will receive `propertyViewDidDisappear` event when the Property View
 | event   | propertyViewDidDisappear                      |
 | context | A unique identifier of the widget's instance. |
 
-This API will be available in SDK 2.0.4.
+This API has been introduced in SDK 2.0.4.
 
 ## On Widget Title Arrived
 
