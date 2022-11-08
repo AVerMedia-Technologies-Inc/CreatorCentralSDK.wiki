@@ -130,7 +130,7 @@ One Package can have one or multiple widgets. For example, our [NumberToolbox](h
 | TitleEditable        | Optional | Indicates if the Widget title can be changed by user. False is read-only. Default value is true.                                                                                           |
 | TitleViewEditable    | Optional | Indicates if the Widget title style can be changed by user. False is read-only. Default value is true.                                                                                     |
 | IconEditable         | Optional | Indicates if the Widget icon can be changed by user. False is read-only. Default value is true.                                                                                            |
-| MultiActionSupported | Optional | Indicates if the Widget supports multi-action. Default value is true. See [Multi-Action](Architecture.md#multi-action).                                                                    |
+| MultiActionSupported | Optional | Indicates if the Widget supports multi-action. Default value is true. See [Multi-Action](Architecture#multi-action).                                                                    |
 | States               | Required | Specifies an array of states. See [States](#states).                                                                                                                                       |
 | Layouts              | Optional | Specifies an array of layouts. See [Layouts](#layouts). If no layout information is provided, the widget will be treated as a 1 * 1 sized.                                                 |
 
