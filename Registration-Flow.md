@@ -59,7 +59,7 @@ After performing these two steps, the package should receive the events through 
 websocket.onmessage = function(evt)
 ```
 
-## Registeration timeout
+## Registration timeout
 
 A minimal registration timeout, 5 seconds, is set by Creator Central. 
 If your package is launched but not registered to Creator Central, we will remove your package from Creator Central.
@@ -154,17 +154,17 @@ The `info` argument used in the registration flow is a JSON object like:
         "language": "en",
         "platform": "mac",
         "platformVersion": "11.0",
-        "version": "1.1.0.75"
+        "version": "1.1.2.18"
     }
 }
 ```
 
-| Application Members | Description                                                                                                                                                                        |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Application Members | Description                                                                                                                                                                                                            |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | language            | In which language used by Creator Central now. <ul><li>`en`: English</li><li>`ja`: Japanese</li><li>`zh_tw`: Tradition Chinese</li><li>`zh_cn`: Simplified Chinese</li><li>`de`: German</li><li>`ko`: Korean</li></ul> |
-| platform            | On which platform the Creator Central is running. <ul><li>`win`: Windows 10 and above.</li><li>`mac`: macOS 11 and above.</li></ul>                                                |
-| platformVersion     | The operation system version.                                                                                                                                                      |
-| version             | The Creator Central application version.                                                                                                                                           |
+| platform            | On which platform the Creator Central is running. <ul><li>`win`: Windows 10 and above.</li><li>`mac`: macOS 11 and above.</li></ul>                                                                                    |
+| platformVersion     | The operation system version.                                                                                                                                                                                          |
+| version             | The Creator Central application version.                                                                                                                                                                               |
 
 
 # Widget Info
