@@ -92,7 +92,7 @@ Creator Central will load your property view page in a Chromium-based browser co
 
 Check [Property View](Property-View) for more detail information.
 
-## Multi-Action
+## Multi Action
 
 Assign as many widgets as you want to a single key, and then activate them one by one separated by intervals with a tap.
 
