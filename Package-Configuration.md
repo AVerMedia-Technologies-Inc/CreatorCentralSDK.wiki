@@ -34,6 +34,7 @@ Developers should modify the fields for your Package/Widget.
             "Tooltip": "Counter",
             "UUID": "com.avermedia.widget.counter",
             "PropertyViewPath": "property/counter/index.html",
+            "MultiActionSupported": false,
             "States": [
                 {
                     "Image": "images/mainpage_btn_tool_counter.svg",
@@ -55,15 +56,16 @@ Developers should modify the fields for your Package/Widget.
             "Tooltip": "Random",
             "UUID": "com.avermedia.widget.random.generator",
             "PropertyViewPath": "property/random/index.html",
+            "MultiActionSupported": false,
             "States": [
                 {
                     "Image": "images/mainpage_btn_tool_random_number_bg.svg",
                     "Title": "Random"
                 }
             ],
-            "TitleEditable": true,
-            "TitleViewEditable": true,
-            "IconEditable": true
+            "TitleEditable": false,
+            "TitleViewEditable": false,
+            "IconEditable": false
         }
     ]
 }
@@ -118,18 +120,19 @@ Package can list its minimal supported version of Creator Central App version an
 
 One Package can have one or multiple widgets. For example, our [NumberToolbox](https://github.com/AVerMedia-Technologies-Inc/NumberToolbox) sample has 2 widgets: *Count* and *Random*.
 
-| Member             | Type     | Description                                                                                                                                                                                |
-|--------------------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Name               | Required | The name of the widget. This string will be displayed to the user in the Widget List.                                                                                                      |
-| Icon               | Required | Widget icon resource file path. This icon will be displayed to the user in the Widget List. The Recommended image size is 75 x 54 in pixel. Creator Central supports PNG, SVG and GIF now. |
-| Tooltip            | Optional | The string is displayed as a tooltip when the user leaves the mouse over your widget in the Widget List.                                                                                   |
-| UUID               | Required | The unique identifier of the widget. See [Package Unique Identifier](Architecture.md#package-unique-identifier) as well.                                                                   |
-| PropertyViewPath   | Optional | The relative path to the Property View HTML file. If missing, the widget will have no Property View.                                                                                       |
-| TitleEditable      | Optional | Indicates if the Widget title can be changed by user. False is read-only. Default value is true.                                                                                           |
-| TitleViewEditable  | Optional | Indicates if the Widget title style can be changed by user. False is read-only. Default value is true.                                                                                     |
-| IconEditable       | Optional | Indicates if the Widget icon can be changed by user. False is read-only. Default value is true.                                                                                            |
-| States             | Required | Specifies an array of states. See [States](#states).                                                                                                                                       |
-| Layouts            | Optional | Specifies an array of layouts. See [Layouts](#layouts). If no layout information is provided, the widget will be treated as a 1 * 1 sized.                                                 |
+| Member               | Type     | Description                                                                                                                                                                                |
+|----------------------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Name                 | Required | The name of the widget. This string will be displayed to the user in the Widget List.                                                                                                      |
+| Icon                 | Required | Widget icon resource file path. This icon will be displayed to the user in the Widget List. The Recommended image size is 75 x 54 in pixel. Creator Central supports PNG, SVG and GIF now. |
+| Tooltip              | Optional | The string is displayed as a tooltip when the user leaves the mouse over your widget in the Widget List.                                                                                   |
+| UUID                 | Required | The unique identifier of the widget. See [Package Unique Identifier](Architecture.md#package-unique-identifier) as well.                                                                   |
+| PropertyViewPath     | Optional | The relative path to the Property View HTML file. If missing, the widget will have no Property View.                                                                                       |
+| TitleEditable        | Optional | Indicates if the Widget title can be changed by user. False is read-only. Default value is true.                                                                                           |
+| TitleViewEditable    | Optional | Indicates if the Widget title style can be changed by user. False is read-only. Default value is true.                                                                                     |
+| IconEditable         | Optional | Indicates if the Widget icon can be changed by user. False is read-only. Default value is true.                                                                                            |
+| MultiActionSupported | Optional | Indicates if the Widget supports multi-action. Default value is true. See [Multi-Action](Architecture.md#multi-action).                                                                    |
+| States               | Required | Specifies an array of states. See [States](#states).                                                                                                                                       |
+| Layouts              | Optional | Specifies an array of layouts. See [Layouts](#layouts). If no layout information is provided, the widget will be treated as a 1 * 1 sized.                                                 |
 
 
 ### States
@@ -161,3 +164,55 @@ This means you can use sizes from 1 * 1 to 5 * 4 to design your widgets to meet 
 If no layout information is provided, the widget will be treated as a 1 * 1 sized.
 
 Check [Display View/Layouts](Display-View#layouts) for more information.
+
+# Localization
+
+We understand that localization is a very important feature to all packages/widgets.
+You can provide the localizations in JSON files located in `lang` folder. 
+For example, you can include a `zh_tw.json` file to localize the package configuration in Tradition Chinese.
+``` json
+{
+    "Name": "Number Toolbox",
+    "Description": "This kit contains counter and random number generator toolbox",
+    "com.avermedia.widget.counter": {
+        "Name": "Counter",
+        "Tooltip": "Counter",
+        "States": [
+            {
+                "Title": "Counter"
+            }
+        ],
+        "Layouts": [
+            {
+                "Title": "Counter"
+            }
+        ]
+    },
+    "com.avermedia.widget.random.generator": {
+        "Name": "Random",
+        "Tooltip": "Random",
+        "States": [
+            {
+                "Title": "Random"
+            }
+        ],
+        "Layouts": [
+            {
+                "Title": "Random"
+            }
+        ]
+    }
+}
+```
+These fields are similar to PackageConfig.json. All of them are optional. 
+That means if you don't provide a localization string, we will use the string from the PackageConfig.json. 
+
+Creator Central currently supports the following languages:
+- English: en.json
+- Traditional Chinese: zh_tw.json
+- Simplified Chinese: zh_cn.json
+- Japanese: ja.json
+- Korean: ko.json
+- German: de.json
+
+Check our sample project [IFTTT](https://github.com/AVerMedia-Technologies-Inc/IFTTT) for more information. 
