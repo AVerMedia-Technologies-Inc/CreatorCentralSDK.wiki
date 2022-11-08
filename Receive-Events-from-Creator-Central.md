@@ -19,6 +19,7 @@ These events will be sent to Package only.
 | [widgetWillDisappear](#widget-disappear)                  | When switching profile, an instance of a widget will be invisible.                                                      |
 | [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                                       |
 | [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                                       |
+| [applicationWillTerminate](#application-terminate)        | When Creator Central is about to terminate.                                                                             |
 | [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.       | 
 | [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.           |
 | [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](Send-Events-To-Creator-Central#get-widget-title-style) event is sent or user changes the style. |
@@ -274,6 +275,26 @@ The package will receive `propertyViewDidDisappear` event when the Property View
 | context | A unique identifier of the widget's instance. |
 
 This API has been introduced in SDK 2.0.4.
+
+## Application Terminate
+
+The package will receive `applicationWillTerminate` event before Creator Central is being terminated. It is a broadcasting message. When package applications receive this message, they have 3 seconds before Creator Central kill them. An app can close resources, save configurations and do other things before shutdown.
+
+``` json
+{
+    "widget": "com.avermedia.example.widget1",
+    "event": "applicationWillTerminate",
+    "context": "<uniqueIdentifier>"
+}
+```
+
+| Members | Description                                   |
+|---------|-----------------------------------------------|
+| widget  | The widget's UUID in PackageConfig.json.      |
+| event   | applicationWillTerminate                      |
+| context | A unique identifier of the widget's instance. |
+
+This API will be introduced in SDK 2.0.5.
 
 ## On Widget Title Arrived
 
