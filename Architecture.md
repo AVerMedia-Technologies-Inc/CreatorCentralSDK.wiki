@@ -91,3 +91,13 @@ A Property View is a HTML5 webpage and designed to be a configuration panel for 
 Creator Central will load your property view page in a Chromium-based browser container.
 
 Check [Property View](Property-View) for more detail information.
+
+## Multi-Action
+
+Assign as many widgets as you want to a single key, and then activate them one by one separated by intervals with a tap.
+
+Example usage: Add a multi-action widget to start your broadcast. 
+1. A OBS Stream widget to start your stream with 30 seconds delay.
+2. A Spotify Play widget to start your playlist.
+3. A Twitch Chat Message widget to welcome your followers.
+4. An Unmute widget to unmute your mic
