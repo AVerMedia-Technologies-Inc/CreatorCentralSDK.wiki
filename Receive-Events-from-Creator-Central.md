@@ -183,6 +183,7 @@ The package will receive `wigetWillAppear` event when:
     "context": "<uniqueIdentifier>",
     "payload": {
         "state": 0,
+        "layout": 0,
         "settings": {}
     }
 }
@@ -199,7 +200,8 @@ The payload object contains the following members:
 
 | Members  | Description                                                                                                  |
 |----------|--------------------------------------------------------------------------------------------------------------|
-| state    | Only set when the widget has multiple states. The zero-based value contains the current state of the action. |
+| state    | The zero-based value contains the current state of the action. To non-multi-state widget, it will be zero.   |
+| layout   | The zero-based value contains the current layout of the action. To non-multi-layout widget, it will be zero. |
 | settings | This JSON object contains data that widget can set and are stored persistently.                              |
 
 This API has been introduced in SDK 2.0.
