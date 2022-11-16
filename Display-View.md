@@ -21,7 +21,8 @@ A widget can have multiple [layouts](Package-Configuration#layouts).
 You may design a widget with different aspect ratios or use multiple grids.
 Creator Central will help user to choose any of them.
 
-For example, a chat box widget may have a large 5 * 4 fullscreen layout and a smaller 2 * 2 size one.
+For example, the Spotify Play Info widget have a large 3 * 2 layout, a medium 2 * 2 layout and a 3 * 1 layout.
+![spotify multi-layout](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/spotify_info_multi_layout1.png)
 
 The table shows how many pixels are used per width and height.
 
