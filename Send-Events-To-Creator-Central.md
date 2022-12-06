@@ -223,7 +223,7 @@ Check [here](Display-View#state-image) to find out more.
 
 | Members | Description                                   |
 |---------|-----------------------------------------------|
-| event   | changeImage                                   |
+| event   | changeIcon                                    |
 | context | A unique identifier of the widget's instance. |
 | payload | A JSON object                                 |
 
