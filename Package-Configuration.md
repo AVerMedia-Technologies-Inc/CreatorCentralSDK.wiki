@@ -4,7 +4,7 @@ Developers should modify the fields for your Package/Widget.
 
 ``` json 
 {
-    "Author": "Mike Yeh",
+    "Author": "AVerMedia",
     "Description": "This kit contains counter and random number generator toolbox",
     "Name": "Number Toolbox",
     "UUID": "com.avermedia.package.number.toolbox",
