@@ -296,7 +296,7 @@ The package will receive `applicationWillTerminate` event before Creator Central
 | event   | applicationWillTerminate                      |
 | context | A unique identifier of the widget's instance. |
 
-This API will be introduced in SDK 2.0.5.
+This API has been introduced in SDK 2.0.5.
 
 ## On Widget Title Arrived
 
