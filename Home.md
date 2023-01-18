@@ -1,8 +1,8 @@
 **Welcome to the Creator Central SDK Wiki!**
 
-![](https://img.shields.io/badge/SDK-2.0.4-yellow)
-![](https://img.shields.io/badge/Creator%20Central-1.1.2.18-orange)
-![](https://img.shields.io/badge/Simulator-1.0.0.5-blue)
+![](https://img.shields.io/badge/SDK-2.0.5-yellow)
+![](https://img.shields.io/badge/Creator%20Central-1.1.2.29-orange)
+![](https://img.shields.io/badge/Simulator-1.0.0.6-blue)
 
 We will describe how you can create widgets to enhance of the ability of AVerMedia Creator Central application.
 
@@ -23,9 +23,11 @@ Please come back and check our documents when possible.
 - Get your [AX devices with Creator Central](https://www.avermedia.com/tw/product-detail/AX310) or try our simulator in [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases).
 
 # Downloads
+Check [AVerMedia website](https://www.avermedia.com/tw/product-detail/AX310#download) to get latest software.
+
 ## Creator Central Installer
-- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.18.exe](https://storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central_Installer_v1.1.2.18_22102410.exe)
-- macOS [AVerMedia.Creator.Central_V1.1.2.18.pkg.zip](https://storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central_V1.1.2.18.pkg.zip)
+- Windows [AVerMedia_Creator_Central_Installer_v1.1.2.29.exe](https://s3.us-west-2.amazonaws.com/storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central_Installer_v1.1.2.29.exe)
+- macOS [AVerMedia+Creator+Central_V1.1.2.29.pkg](https://s3.us-west-2.amazonaws.com/storage.avermedia.com/web_release_www/software/AVerMedia+Creator+Central_V1.1.2.29.pkg)
 ## Creator Central Simulator
-- Windows [Creator.Central.Simulator_v1.0.0.5.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.4/Creator.Central.Simulator_v1.0.0.5.zip)
-- macOS [CreatorCentralSimulator_v1.0.0.3.dmg](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.2/CreatorCentralSimulator_v1.0.0.3.dmg)
+- Windows [Creator.Central.Simulator_v1.0.0.6.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/Creator.Central.Simulator_v1.0.0.6.zip)
+- macOS [CreatorCentralSimulator_v1.0.0.6.dmg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/CreatorCentralSimulator_v1.0.0.6.dmg.zip)
