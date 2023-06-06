@@ -360,7 +360,7 @@ The payload object contains the following members:
 
 | Payload  | Required | Description                                                                                                                                                                                            |
 |----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
+| type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled (Only supports 1x1 widgets now.)</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
 
 If you want to change the icon itself, please use [changeIcon](#change-widget-icon).
 
