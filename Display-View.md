@@ -49,6 +49,8 @@ There are 3 effects provided by Creator Central: **press**, **invalid** and **cl
 All widgets will be loaded with clear effect.
 You can use [changeActionEffect](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Send-Events-To-Creator-Central#change-widget-action-effect) to change effects.
 
+* Note: Invalid state only supports 1x1 widget now.
+
 ## Image
 
 It is an overlay image. It will cover all state titles and state images and have custom display by yourself.
