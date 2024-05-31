@@ -130,12 +130,12 @@ One Package can have one or multiple widgets. For example, our [NumberToolbox](h
 | TitleEditable        | Optional | Indicates if the Widget title can be changed by user. False is read-only. Default value is true.                                                                                           |
 | TitleViewEditable    | Optional | Indicates if the Widget title style can be changed by user. False is read-only. Default value is true.                                                                                     |
 | IconEditable         | Optional | Indicates if the Widget icon can be changed by user. False is read-only. Default value is true.                                                                                            |
-| MultiActionSupported | Optional | Indicates if the Widget supports multi-action. Default value is true. See [Multi-Action](Architecture#multi-action).                                                                    |
-| States               | Required | Specifies an array of states. See [States](#states).                                                                                                                                       |
-| Layouts              | Optional | Specifies an array of layouts. See [Layouts](#layouts). If no layout information is provided, the widget will be treated as a 1 * 1 sized.                                                 |
+| MultiActionSupported | Optional | Indicates if the Widget supports multi-action. Default value is true. See [Multi-Action](Architecture#multi-action).                                                                       |
+| States               | Required | Specifies an array of states. See [States](#widget-states).                                                                                                                                |
+| Layouts              | Optional | Specifies an array of layouts. See [Layouts](#widget-layouts). If no layout information is provided, the widget will be treated as a 1 * 1 sized.                                          |
 
 
-### States
+### Widget States
 
 Each widget can have one or more states. For example, the Switch widget can have two states, ON and OFF.
 The package can send a [changeState](Send-Events-To-Creator-Central#change-widget-state) event.
@@ -148,7 +148,7 @@ The package can send a [changeState](Send-Events-To-Creator-Central#change-widge
 Check [Display View/States](Display-View#states) for more information.
 
 
-### Layouts
+### Widget Layouts
 
 Creator Central supports multiple layouts defined by widgets in the package to meet functional needs.
 The unit of width and height is a grid on the panel. The total size of the panel is a 5 * 4 grid.
