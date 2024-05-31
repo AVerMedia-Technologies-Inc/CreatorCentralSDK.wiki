@@ -3,21 +3,21 @@ A Display View is a Widget's front end view to users.
 # Introduction
 
 The display view is a view created by Creator Central for a widget. 
-A default state is required in [PackageConfig.json](Package-Configuration#states).
+A default state is required in [PackageConfig.json](Package-Configuration#widget-states).
 
 In the [widget list](Terminology#widget-list), you can see a widget is shown with its icon and title.
 When user drag a new widget to the [Panel](Terminology#panel), Creator Central will load the default state of the widget.
 
 # States
 
-A widget can have multiple [states](Package-Configuration#states).
+A widget can have multiple [states](Package-Configuration#widget-states).
 You can directly provide two icon resource files and use [changeState](Send-Events-To-Creator-Central#change-widget-state) to switch between them.
 
-For example, a switch widget can have an ON state and an OFF state.
+For example, a switch widget can have an __ON__ state and an __OFF__ state.
 
 # Layouts
 
-A widget can have multiple [layouts](Package-Configuration#layouts). 
+A widget can have multiple [layouts](Package-Configuration#widget-layouts). 
 You may design a widget with different aspect ratios or use multiple grids.
 Creator Central will help user to choose any of them.
 
