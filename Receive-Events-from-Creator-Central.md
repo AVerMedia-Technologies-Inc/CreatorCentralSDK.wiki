@@ -15,10 +15,10 @@ These events will be sent to Package only.
 | [actionDown](#action-down)                                | When a user pressed the widget on the panel or a function key of AX devices.                                            |
 | [actionUp](#action-up)                                    | When a user released his finger from the panel or a function key of AX devices.                                         |
 | [actionTriggered](#action-triggered)                      | When a user pressed a widget and then released within it.                                                               |
-| [widgetWillAppear](#widget-appear)                        | When an instance of a widget is displayed on Creator Central.                                                           |
-| [widgetWillDisappear](#widget-disappear)                  | When switching profile, an instance of a widget will be invisible.                                                      |
-| [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                                       |
-| [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                                       |
+| [widgetWillAppear](#widget-appear)                        | When a widget instance is about to be displayed on Creator Central.                                                                 |
+| [widgetWillDisappear](#widget-disappear)                  | When a widget instance is about to be removed from Creator Central.                                                                 |
+| [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                                                   |
+| [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                                                   |
 | [applicationWillTerminate](#application-terminate)        | When Creator Central is about to terminate.                                                                             |
 | [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.       | 
 | [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.           |
