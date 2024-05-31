@@ -214,5 +214,6 @@ Creator Central currently supports the following languages:
 - Japanese: ja.json
 - Korean: ko.json
 - German: de.json
+- Spain: es.json
 
 Check our sample project [IFTTT](https://github.com/AVerMedia-Technologies-Inc/IFTTT) for more information. 
