@@ -268,7 +268,7 @@ This API has been introduced in SDK 2.0.
 ## Change Widget State
 
 The package can send `changeState` to change the state of a widget that supports multiple states.
-These states are defined in [PackageConfig.json](Package-Configuration#states).
+These states are defined in [PackageConfig.json](Package-Configuration#widget-states).
 Check [here](Display-View#states) to find out more.
 
 ``` json
@@ -358,8 +358,8 @@ You can check [Widget Effects](https://github.com/AVerMedia-Technologies-Inc/Cre
 
 The payload object contains the following members:
 
-| Payload  | Required | Description                                                                                                                                                                                            |
-|----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Payload  | Required | Description                                                                                                                                                                                                                             |
+|----------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | type     | Required | Only supports "press", "invalid", and "clear" now.<br/><ul><li>press: widget is pressed</li><li>invalid: widget is disabled (Only supports 1x1 widgets now.)</li><li>clear: restore original state</li><li>inactive: reserved</li></ul> |
 
 If you want to change the icon itself, please use [changeIcon](#change-widget-icon).
