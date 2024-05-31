@@ -10,20 +10,20 @@ Both the Package and the Property View can receive these events:
 
 These events will be sent to Package only. 
 
-| Event                                                     | Description                                                                                                             |
-|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| [actionDown](#action-down)                                | When a user pressed the widget on the panel or a function key of AX devices.                                            |
-| [actionUp](#action-up)                                    | When a user released his finger from the panel or a function key of AX devices.                                         |
-| [actionTriggered](#action-triggered)                      | When a user pressed a widget and then released within it.                                                               |
+| Event                                                     | Description                                                                                                                         |
+|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| [actionDown](#action-down)                                | When a user pressed the widget on the panel or a function key of AX devices. It will also be triggered when a knob is pressed down. |
+| [actionUp](#action-up)                                    | When a user released his finger from the panel or a function key of AX devices. It will also be triggered when a knob is released.  |
+| [actionTriggered](#action-triggered)                      | When a user pressed and then released within a widget.                                                                              |
 | [widgetWillAppear](#widget-appear)                        | When a widget instance is about to be displayed on Creator Central.                                                                 |
 | [widgetWillDisappear](#widget-disappear)                  | When a widget instance is about to be removed from Creator Central.                                                                 |
 | [propertyViewDidAppear](#property-view-appear)            | When the Property View is displayed in the Panel.                                                                                   |
 | [propertyViewDidDisappear](#property-view-disappear)      | When the Property View is removed from the Panel.                                                                                   |
-| [applicationWillTerminate](#application-terminate)        | When Creator Central is about to terminate.                                                                             |
-| [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.       | 
-| [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.           |
-| [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](Send-Events-To-Creator-Central#get-widget-title-style) event is sent or user changes the style. |
-| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](Send-Events-To-Creator-Central#send-to-package).                             |
+| [applicationWillTerminate](#application-terminate)        | When Creator Central is about to terminate.                                                                                         |
+| [didReceiveWidgetTitle](#on-widget-title-arrived)         | When [getWidgetTitle](Send-Events-To-Creator-Central#get-widget-title) event is sent or a user changes the title.                   | 
+| [didReceiveWidgetIcon](#on-widget-icon-arrived)           | When [getWidgetIcon](Send-Events-To-Creator-Central#get-widget-icon) event is sent or a user changes an icon.                       |
+| [didReceiveFontAttribute](#on-widget-title-style-arrived) | When [getFontAttribute](Send-Events-To-Creator-Central#get-widget-title-style) event is sent or user changes the style.             |
+| [sendToPackage](#on-package-message-arrived)              | When a message is sent via [sendToPackage](Send-Events-To-Creator-Central#send-to-package).                                         |
 
 The Property View will receive these events. The Package won't receive them.
 

@@ -75,3 +75,12 @@ There are a few ways to change the state image:
 - A user change it (if available). It will be stored persistently.
 - Use [changeIcon](Send-Events-To-Creator-Central#change-widget-icon) to change it. It will be lost when app is reloaded.
 - A state change. Use [changeState](Send-Events-To-Creator-Central#change-widget-state) to change it. 
+
+# Debugging
+
+For debugging, you can use the [Simulator](Simulator) to test your widget. 
+Simulator can help you to test your widget in a controlled environment.
+It also can capture the stdout and stderr from your binary or javascript console log.
+
+If you are using JavaScript, you can also use the browser's developer tools to debug your widget.
+See [Property View Debugging](Property-View#debugging) for more information.

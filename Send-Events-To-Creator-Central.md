@@ -11,18 +11,18 @@ The Package and Property View can send following events to Creator Central appli
 
 The following events are exclusive to Package:
 
-| Event                                              | Description                                               |
-|----------------------------------------------------|-----------------------------------------------------------|
-| [changeTitle](#change-widget-title)                | Change widget's title of a specific state.                |
-| [changeIcon](#change-widget-icon)                  | Change widget's image of a specific state.                |
-| [changeImage](#change-widget-image)                | Change widget's image displayed now.                      |
-| [changeState](#change-widget-state)                | Apply the state to an instance of a widget.               |
-| [changeFontAttribute](#change-widget-title-style)  | Change widget's fonts and attributes.                     |
-| [changeActionEffect](#change-widget-action-effect) | Change widget's action effect.                            |
-| [getWidgetTitle](#get-widget-title)                | Request the title list for the widget's instance.         |
-| [getWidgetIcon](#get-widget-icon)                  | Request the icon list for the widget's instance.          |
-| [getFontAttribute](#get-widget-title-style)        | Request the font attribute of a widget.                   |
-| [sendToPropertyView](#send-to-property-view)       | Send a payload to the property view                       |
+| Event                                              | Description                                       |
+|----------------------------------------------------|---------------------------------------------------|
+| [changeTitle](#change-widget-title)                | Change widget's title of a specific state.        |
+| [changeIcon](#change-widget-icon)                  | Change widget's image of a specific state.        |
+| [changeImage](#change-widget-image)                | Change widget's image displayed now.              |
+| [changeState](#change-widget-state)                | Apply the state to an instance of a widget.       |
+| [changeFontAttribute](#change-widget-title-style)  | Change widget's fonts and attributes.             |
+| [changeActionEffect](#change-widget-action-effect) | Change widget's action effect.                    |
+| [getWidgetTitle](#get-widget-title)                | Request the title list for the widget's instance. |
+| [getWidgetIcon](#get-widget-icon)                  | Request the icon list for the widget's instance.  |
+| [getFontAttribute](#get-widget-title-style)        | Request the font attribute of a widget.           |
+| [sendToPropertyView](#send-to-property-view)       | Send a payload to the property view               |
 
 The following events are exclusive to Property View:
 

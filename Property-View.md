@@ -44,6 +44,9 @@ Please consider to apply the CSS we provided. This make the Property View more c
 
 # Debugging
 
+The Qt WebEngine module provides web developer tools that make it easy to inspect and debug layout and performance issues of any web content.
+For more detail, reference to [Qt WebEngine Debugging and Profiling](https://doc.qt.io/qt-6/qtwebengine-debugging.html).
+
 Yo can use Google Chrome's web developer tools to debug your property view pages.
 
 To enable the HTML remote debugger in Creator Central.
@@ -69,5 +72,5 @@ defaults write com.avermedia.AVerMedia-Creator-Central ax_html_remote_enabled -b
 
 ### Creator Central Simulator
 
-Follow above instructions on your platflam. DevTools is enabled by default.
-You cab open your Google Chrome and navigate to **localhost:42788**
+Follow above instructions on your platform. DevTools is enabled by default.
+You can open your Google Chrome and navigate to **localhost:42788**

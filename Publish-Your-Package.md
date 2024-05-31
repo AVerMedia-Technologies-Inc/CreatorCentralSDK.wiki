@@ -14,9 +14,9 @@ Creator Central can import a package locally.  You can use this feature to test 
 
 ## Use Export Tool
 
-We also have a simulator software with every SDK release to help you develop your package and widget more easily. It can directly test your package and widgets before publish it. It can export the package file and deploy to our widget store.
+We also have a [Simulator](Simulator.md) with every SDK release to help you develop your package and widget more easily. It can directly test your package and widgets before publish it. It can export the package file and deploy to our widget store.
 
-Check our [Releases](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases) section and download it. 
+Check our [Simulator](Simulator.md) wiki for more information. 
 
 ## Manually made
 
@@ -25,4 +25,4 @@ A standard package for Creator Central is a zipped file with extension `creatorC
 
 You can zip your package into a single file and rename the extension to `creatorCentrl`. 
 
-You can downalod a [sample package](https://github.com/AVerMedia-Technologies-Inc/IFTTT/blob/main/Release/com.avermedia.ifttt.creatorCentral) file from our [IFTTT Webhooks](https://github.com/AVerMedia-Technologies-Inc/IFTTT) project and unzip it with any file archive utility.
+You can download a [sample package](https://github.com/AVerMedia-Technologies-Inc/IFTTT/blob/main/Release/com.avermedia.ifttt.creatorCentral) file from our [IFTTT Webhooks](https://github.com/AVerMedia-Technologies-Inc/IFTTT) project and unzip it with any file archive utility.

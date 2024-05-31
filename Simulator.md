@@ -2,7 +2,6 @@
 - Windows [Creator.Central.Simulator_v1.1.0.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/Creator.Central.Simulator_v1.1.0.zip)
 - macOS [CreatorCentralSimulator_v1.0.0.6.dmg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/CreatorCentralSimulator_v1.0.0.6.dmg.zip)
 
-
 # Introduction
 
 The simulator is a tool provided by Creator Central to help you develop and test your widgets before deploying them.
@@ -52,3 +51,12 @@ It will also check the compatibility of the package with the simulator.
 Check [PackageConfig.json](Package-Configuration) for more information about the package structure.
 
 ![log](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/blob/main/v2/images/validator_empty.png)
+
+## DevTools for JavaScript Widgets
+
+The Qt WebEngine module provides web developer tools that make it easy to inspect and debug layout and performance issues of any web content.
+For more detail, reference to [Qt WebEngine Debugging and Profiling](https://doc.qt.io/qt-6/qtwebengine-debugging.html).
+
+By default, the Qt WebEngine debugging is enabled in Simulator. Open your browser and navigate to localhost:42788.
+If you cannot start Qt DevTools on your computer, it may be caused by some other applications use port 42788.
+Not much we can help. Sorry.
