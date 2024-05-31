@@ -1,4 +1,7 @@
 ![](https://img.shields.io/badge/Simulator-1.1.0-blue)
+- Windows [Creator.Central.Simulator_v1.1.0.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/Creator.Central.Simulator_v1.1.0.zip)
+- macOS [CreatorCentralSimulator_v1.0.0.6.dmg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/CreatorCentralSimulator_v1.0.0.6.dmg.zip)
+
 
 # Introduction
 
