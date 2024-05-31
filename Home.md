@@ -30,6 +30,6 @@ Check [AVerMedia website](https://www.avermedia.com/tw/product-detail/AX310#down
 - macOS [AVerMedia+Creator+Central_V1.1.2.63.pkg](https://storage.avermedia.com/web_release_www/software/AVerMedia_Creator_Central-V1.1.2.63.pkg.zip)
 ## Creator Central Simulator
 - Windows [Creator.Central.Simulator_v1.1.0.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/Creator.Central.Simulator_v1.1.0.zip)
-- macOS [CreatorCentralSimulator_v1.1.0.dmg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/CreatorCentralSimulator_v1.1.0.dmg.zip)
+- macOS [CreatorCentralSimulator_v1.0.0.6.dmg.zip](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/releases/download/SDK_v2.0.5/CreatorCentralSimulator_v1.0.0.6.dmg.zip)
 
 Read [Simulator](https://github.com/AVerMedia-Technologies-Inc/CreatorCentralSDK/wiki/Simulator) to understand more.
